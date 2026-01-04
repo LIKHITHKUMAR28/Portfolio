@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Globe, Code, Lightning, Rocket, Heart, Database, GitBranch, Cube, Terminal, Cloud } from 'phosphor-react';
+import { Globe, Code, Users, Lightning, Sparkle, Rocket, StackSimple, Heart, Database, GitBranch, Cube, Terminal, Cloud, ChatCircle, Lightbulb, Clock, PuzzlePiece } from 'phosphor-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -11,20 +11,21 @@ const About = () => {
   const contentRef = useRef<HTMLDivElement>(null);
   const skillsRef = useRef<HTMLDivElement>(null);
 
-  const skills = [
-    { icon: Globe, name: 'HTML5/CSS3', level: 95 },
-    { icon: Code, name: 'JavaScript', level: 90 },
-    { icon: Code, name: 'React/Redux', level: 95 },
-    { icon: Lightning, name: 'Tailwind CSS', level: 91 },
-    { icon: Cube, name: 'Bootstrap', level: 91 },
-    { icon: Rocket, name: 'Next.js', level: 85 },
-    { icon: Heart, name: 'UI/UX Design', level: 87 },
-    { icon: Terminal, name: 'Node.js/Express.js', level: 87 },
-    { icon: Database, name: 'MongoDB', level: 87 },
-    { icon: Database, name: 'PostgreSQL', level: 87 },
-    { icon: GitBranch, name: 'Git', level: 89 },
-    { icon: Cube, name: 'GitHub', level: 83 },
-  ];
+const skills = [
+  { icon: Heart, name: 'UI / UX Design (Figma)', level: 91 },
+  { icon: Globe, name: 'HTML5 / CSS3', level: 95 },
+  { icon: Code, name: 'JavaScript (ES6+)', level: 90 },
+  { icon: Code, name: 'React.js', level: 83 },
+  { icon: Database, name: 'MongoDB / My SQL', level: 85 },
+  { icon: Lightning, name: 'Tailwind CSS', level: 89 },
+  { icon: GitBranch, name: 'Git & Version Control', level: 89 },
+  { icon: ChatCircle, name: 'Communication', level: 90 },
+  { icon: Users, name: 'Teamwork & Collaboration', level: 92 },
+  { icon: Lightbulb, name: 'Problem Solving', level: 93 },
+  { icon: PuzzlePiece, name: 'Adaptability', level: 95 },
+  { icon: Clock, name: 'Time Management', level: 90 },
+];
+
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -101,25 +102,31 @@ const About = () => {
             </div>
 
             <p className="text-lg text-muted-foreground leading-relaxed">
-              I’m a Full-Stack Developer with 1 year of hands-on experience building fast, scalable, and responsive web applications using React.js, Node.js, Express, MongoDB, and PostgreSQL/MySQL. I specialize in creating secure RESTful APIs, implementing modern frontend interfaces, and managing full deployment pipelines using tools like Docker and Git.
+              I’m a UI/UX Designer and Frontend Developer passionate about building modern, responsive, and visually engaging digital experiences.
+I specialize in creating elegant, performance-driven interfaces using React.js, Tailwind CSS, and Framer Motion, ensuring every interaction feels smooth and meaningful.
             </p>
 
             <p className="text-lg text-muted-foreground leading-relaxed">
-              My skill set spans both frontend and backend development, with a strong focus on clean code, smooth user experiences, and animation-driven UI using libraries like Framer Motion. I'm passionate about solving real-world problems with practical, efficient, and user-centered solutions.
+              With a strong design foundation, I translate ideas into pixel-perfect layouts using Figma, focusing on accessibility, usability, and consistency.
+My approach blends creativity and logic transforming concepts into intuitive, user-first interfaces that look great on every screen.
+            </p>
+
+            <p className="text-lg text-muted-foreground leading-relaxed">
+             I love solving design challenges, refining details, and bringing interfaces to life through animation, structure, and thoughtful user flow.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-4">
               <div className="glass px-4 py-2 rounded-lg">
-                <span className="text-primary-glow font-medium">1</span>
-                <span className="text-muted-foreground ml-1">Years Experience</span>
+                <span className="text-primary-glow font-medium">🎨</span>
+                <span className="text-muted-foreground ml-1">UI/UX & Frontend Focused</span>
               </div>
               <div className="glass px-4 py-2 rounded-lg">
-                <span className="text-secondary-glow font-medium">3+</span>
+                <span className="text-secondary-glow font-medium">4+</span>
                 <span className="text-muted-foreground ml-1">Projects Completed</span>
               </div>
               <div className="glass px-4 py-2 rounded-lg">
-                <span className="text-accent-glow font-medium">100%</span>
-                <span className="text-muted-foreground ml-1">Client Satisfaction</span>
+                <span className="text-accent-glow font-medium">💯</span>
+                <span className="text-muted-foreground ml-1">Committed to Clean, User-Centric Design</span>
               </div>
             </div>
           </div>

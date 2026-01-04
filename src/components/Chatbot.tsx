@@ -8,7 +8,7 @@ const Chatbot: React.FC = () => {
   const [messages, setMessages] = useState([
     {
       id: 1,
-      text: "Hi! I'm AI assistant. How can I help you today?",
+      text: "Hi — I'm Likhith's assistant. Ask me about his work, skills, or how to get in touch.",
       isBot: true,
       timestamp: new Date()
     }
@@ -57,22 +57,80 @@ const Chatbot: React.FC = () => {
       timestamp: new Date()
     };
 
+    // append user message
     setMessages(prev => [...prev, newUserMessage]);
     setMessage('');
 
+    // simple simulated response after 900ms
     setTimeout(() => {
-      const userInput = message.toLowerCase();
+      const userInput = (message || '').toLowerCase();
 
-      let reply = "Sorry, I didn't understand that. Can you rephrase it?";
+      // default reply
+      let reply = "Sorry, I didn't catch that. Could you try asking in another way?";
 
-      if (userInput.includes("services")) {
-        reply = "CodeZenith offers services in frontend, backend development, animations, and AI integration. Would you like a portfolio link?";
-      } else if (userInput.includes("contact")) {
-        reply = "You can contact CodeZenith via the contact form above or email him directly at codezenithhq@gmail.com";
-      } else if (userInput.includes("react") || userInput.includes("gsap")) {
-        reply = "Yes! CodeZenith uses React, GSAP, and even WebGL to build stunning UIs.";
-      } else if (userInput.includes("project")) {
-        reply = "Tell me more about your project! CodeZenith can help with frontend, backend, UI/UX design, and building full-stack web applications.";
+      // greetings
+      if (/(hi|hello|hey|good morning|good evening)/.test(userInput)) {
+        reply = "Hello! I'm Likhith's assistant — ask me about his projects, skills, or how to get in touch.";
+      }
+
+      // services / offerings
+      else if (userInput.includes("services") || userInput.includes("offer") || userInput.includes("what do you do")) {
+        reply = "Likhith provides frontend development, UI/UX design, motion animations, and end-to-end web app development. He also has experience deploying apps to Vercel and Railway.";
+      }
+
+      // contact
+      else if (userInput.includes("contact") || userInput.includes("email") || userInput.includes("phone")) {
+        reply = "You can reach Likhith at likhithkumar581@gmail.com or +91 9019624773. For project inquiries, use the contact form on the portfolio.";
+      }
+
+      // projects generic
+      else if (userInput.includes("project") || userInput.includes("work") || userInput.includes("portfolio")) {
+        reply = "Key projects include Monexa (project management dashboard), ZentraFi (personal finance manager), and Penny Pilot (finance UI/UX prototype). I can share details or links if you want.";
+      }
+
+      // Monexa specific
+      else if (userInput.includes("monexa")) {
+        reply = "Monexa is a Jira-like project management app with role-based access, Kanban boards, and modern UI. Built with the MERN stack and enhanced with Framer Motion for smooth interactions.";
+      }
+
+      // ZentraFi specific
+      else if (userInput.includes("zentrafi") || userInput.includes("zentra")) {
+        reply = "ZentraFi is a personal finance tracker featuring dashboards, budgeting tools, and expense visualizations. It's a full-stack app emphasizing clarity and actionable insights.";
+      }
+
+      // Penny Pilot specific
+      else if (userInput.includes("penny") || userInput.includes("pilot")) {
+        reply = "Penny Pilot is a Figma-driven UI/UX concept for a minimalist finance tracker — focused on micro-interactions, accessibility, and mobile-first flows.";
+      }
+
+      // tech / skills
+      else if (userInput.includes("tech") || userInput.includes("skills") || userInput.includes("stack")) {
+        reply = "Primary technologies: React, Tailwind CSS, Framer Motion, Next.js, JavaScript (ES6+). Also experienced with Node.js, Express, MongoDB, and Figma for design.";
+      }
+
+      // animation libs
+      else if (userInput.includes("gsap") || userInput.includes("framer") || userInput.includes("animation")) {
+        reply = "Yes — Likhith uses Framer Motion for UI animation and is familiar with GSAP for more complex timeline animations when needed.";
+      }
+
+      // availability / internships / freelance
+      else if (userInput.includes("available") || userInput.includes("intern") || userInput.includes("hire") || userInput.includes("freelance")) {
+        reply = "Likhith is open to internships and freelance collaborations. Mention your project brief and preferred timeline and he'll respond with availability.";
+      }
+
+      // resume
+      else if (userInput.includes("resume") || userInput.includes("cv")) {
+        reply = "You can download Likhith's resume from the portfolio or ask here and he'll provide a copy via email.";
+      }
+
+      // location / timezone
+      else if (userInput.includes("where") && userInput.includes("based")) {
+        reply = "Likhith is based in Bengaluru, Karnataka (India) and is open to remote collaborations.";
+      }
+
+      // fallback when user asks about examples or demos
+      else if (userInput.includes("demo") || userInput.includes("live") || userInput.includes("link")) {
+        reply = "Live demos and project links are available on the portfolio. Tell me which project and I can point you to its demo or repo.";
       }
 
       const botResponse = {
@@ -83,7 +141,7 @@ const Chatbot: React.FC = () => {
       };
 
       setMessages(prev => [...prev, botResponse]);
-    }, 1000);
+    }, 900);
 
   };
 

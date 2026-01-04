@@ -13,10 +13,10 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "Bike-time – Immersive Experience",
-      description: "Developed an interactive biking experience website featuring dynamic animations, route exploration, performance stats, and a sleek responsive interface for riders and enthusiasts.",
-      image: "/Images/project-1.jpg",
-      tech: ["React", "Node.js", "Framer Motion", "Express.js", "PostgreSQL", "Tailwind CSS", "Docker"],
+      title: "Monexa — Project Management Dashboard",
+      description: "A collaborative project and ticket management platform designed for teams to plan, assign, and track work effortlessly. Features a modern dashboard, Kanban board, and role-based access with smooth UI transitions.",
+      image: "/Images/Monexa.png",
+      tech: ["React", "Node.js", "MongoDB", "Express.js", "JWT", "Tailwind CSS"],
       liveUrl: "",
       githubUrl: ""
     },
@@ -24,18 +24,18 @@ const Projects = () => {
     {
       id: 2,
       title: "3D Portfolio Website – Interactive & Animated",
-      description: "A visually engaging portfolio website featuring real-time 3D elements with Spline, fluid animations using GSAP, and a responsive UI built with React and Tailwind CSS.",
+      description: "A visually engaging personal portfolio designed and developed with motion-driven interactions, clean typography, and smooth animations using Framer Motion and Tailwind CSS.",
       image: "/Images/project-2.jpg",
-      tech: ["React", "Spline", "GSAP", "Tailwind CSS", "Vercel"],
+      tech: ["React", "Framer Motion", "Tailwind CSS", "Vercel", "Figma"],
       liveUrl: "",
       githubUrl: ""
     },
     {
       id: 3,
-      title: "3D Website Landing Page",
-      description: "A modern 3D landing page built with Spline, HTML, and CSS, featuring smooth animations, interactive visuals, and a responsive, elegant layout for an engaging and immersive user experience across all devices.",
-      image: "/Images/project-3.jpg",
-      tech: ["HTML", "CSS", "Spline"],
+      title: "ZentraFi — Personal Finance Manager",
+      description: "A full-stack personal finance tracking application that visualizes expenses, budgets, and savings goals through interactive charts and a clean, responsive interface.",
+      image: "/Images/Zentrafi.png",
+      tech: ["React", "Node.js", "MongoDB", "Recharts", "Tailwind CSS"],
       liveUrl: "",
       githubUrl: ""
     }
@@ -107,7 +107,7 @@ const Projects = () => {
           </h2>
           <div className="w-20 h-1 bg-gradient-primary rounded-full mx-auto mb-6" />
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            A curated collection of full stack projects demonstrating my expertise in building modern, scalable web applications — from intuitive frontends to robust backend systems.          </p>
+            A curated showcase of my work combining design thinking and modern frontend engineering — from dynamic interfaces to full-stack applications that emphasize usability, performance, and clean aesthetics.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

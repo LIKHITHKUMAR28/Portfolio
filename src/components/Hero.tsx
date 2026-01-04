@@ -93,8 +93,8 @@ const Hero = () => {
 
   const downloadCV = () => {
     const link = document.createElement('a');
-    link.href = '/Images/CodeZenith-Resume.pdf';
-    link.download = 'CodeZenith-Resume.pdf';
+    link.href = '/Images/Likhith Kumar L J.pdf';
+    link.download = 'Resume.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -113,16 +113,18 @@ const Hero = () => {
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
         <h1 ref={titleRef} className="text-4xl md:text-6xl lg:text-7xl font-light text-foreground mb-6 leading-tight">
           Hi, I'm{' '}
-          <span className="text-glow bg-gradient-primary bg-clip-text text-transparent">
-            CodeZenith
+          <span className="text-glow bg-gradient-primary bg-clip-text text-transparent font-semibold">
+            Likhith Kumar L J
           </span>
-          {' '}–{' '}
-          <br className="hidden md:block" />
-          <span className="text-primary-glow">Full Stack Developer</span>
-        </h1>
+          {' '}–{' '} </h1>
+          <p className="text-xl md:text-2xl font-medium text-primary-glow mb-4">
+            Frontend Developer&nbsp;&nbsp;•&nbsp;&nbsp;UI/UX Designer
+          </p>
 
-        <p ref={subtitleRef} className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed">
-          Full Stack Developer crafting modern, responsive web apps with clean UI and robust backend architecture
+        <p ref={subtitleRef} className="text-base md:text-lg text-muted-foreground mb-10 max-w-2xl mx-auto leading-relaxed font-light">
+          I design and develop clean, responsive, and visually engaging digital experiences. 
+    My focus lies in crafting modern interfaces with seamless motion, accessibility, 
+    and performance — blending design thinking with front-end engineering.
         </p>
 
         <div ref={ctaRef} className="flex flex-col sm:flex-row items-center justify-center gap-4">

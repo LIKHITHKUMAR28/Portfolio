@@ -93,9 +93,7 @@ const Contact = () => {
             Get In <span className="text-primary-glow">Touch</span>
           </h2>
           <div className="w-20 h-1 bg-gradient-primary rounded-full mx-auto mb-6" />
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Have a project in mind or just want to say hello? Drop me a message and let's create something amazing together.
-          </p>
+          
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12">
@@ -135,9 +133,7 @@ const Contact = () => {
                 Let's Connect
               </h3>
               <p className="text-muted-foreground leading-relaxed mb-8">
-                I'm always excited to work on new projects and collaborate with amazing people.
-                Whether you have a specific project in mind or just want to explore possibilities,
-                I'd love to hear from you.
+                I’m always open to connecting with creative teams and forward-thinking organizations. Whether it’s a new opportunity, an idea for a web project, or a collaboration in design and development, I’d love to contribute my skills and grow through meaningful work.
               </p>
             </div>
 
@@ -148,7 +144,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-foreground font-medium">Email</p>
-                  <p className="text-muted-foreground">codezenithhq@gmail.com</p>
+                  <p className="text-muted-foreground">likhithkumar581@gmail.com</p>
                 </div>
               </div>
 
@@ -158,7 +154,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-foreground font-medium">Phone</p>
-                  <p className="text-muted-foreground">+91 9999999999</p>
+                  <p className="text-muted-foreground">+91 9019624773</p>
                 </div>
               </div>
 
@@ -168,7 +164,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-foreground font-medium">Location</p>
-                  <p className="text-muted-foreground">New York City, New York</p>
+                  <p className="text-muted-foreground">Bengaluru, Karnataka</p>
                 </div>
               </div>
             </div>
@@ -176,10 +172,10 @@ const Contact = () => {
             <div>
               <h4 className="text-lg font-medium text-foreground mb-4">Follow Me</h4>
               <div className="flex gap-4">
-                <a href="#" className="w-12 h-12 bg-gradient-primary rounded-lg flex items-center justify-center hover:shadow-glow-primary transition-all duration-300 hover:scale-110">
+                <a href="https://github.com/LIKHITHKUMAR28" className="w-12 h-12 bg-gradient-primary rounded-lg flex items-center justify-center hover:shadow-glow-primary transition-all duration-300 hover:scale-110">
                   <GithubLogo size={20} className="text-primary-foreground" />
                 </a>
-                <a href="#" className="w-12 h-12 bg-gradient-secondary rounded-lg flex items-center justify-center hover:shadow-glow-secondary transition-all duration-300 hover:scale-110">
+                <a href="https://www.linkedin.com/m/in/likhith-kumar-l-j-86538525b" className="w-12 h-12 bg-gradient-secondary rounded-lg flex items-center justify-center hover:shadow-glow-secondary transition-all duration-300 hover:scale-110">
                   <LinkedinLogo size={20} className="text-secondary-foreground" />
                 </a>
               </div>
